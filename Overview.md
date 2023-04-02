@@ -73,9 +73,10 @@ Both the Mover console and Mover Unity games are the exact same game, just as wi
 ## Next...
 If you've completed the above steps, you're in a very good position to begin programming your own blockchain-based dapp/game.
 
-Make certain that you've reviewed the tutorial on SQLite as that is probably the best choice for you to create a game on the SpaceXpanse Multiverse platform.
+Make certain that you've reviewed the tutorial on SQLite as that is probably the best choice for you to create a dapp/game on the SpaceXpanse Multiverse platform.
 
 The next thing to do is to explore other documentation linked in the sidebar navigation. There's a wealth of information there and most is very easy to get through quickly.
 
 ## Developer Support
-If you have questions, visit the [SpaceXpanse Multiverse Discord channel](https://discord.gg/uPJdncgrBe). You can ask questions and get answers there.
+If you have questions, visit the [SpaceXpanse Multiverse disscussions](https://github.com/orgs/SpaceXpanse/discussions). You can ask questions and get answers there.  
+For further support go to [SpaceXpanse Multiverse Discord server](https://discord.gg/uPJdncgrBe).

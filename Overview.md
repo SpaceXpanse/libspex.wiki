@@ -4,14 +4,14 @@ The SpaceXpanse ROD blockchain is a decentralized data store. And there are 3 ma
 
 1. **Daemon **or headless part of ROD core wallet 
 2. **Game State Processor** or GSP
-3. Front end or **Metaverse Simulator**
+3. Front end or **Metaverse**
 
 
 The **daemon **(spacexpansed) is the software that interfaces with the ROD blockchain. It has a JSON-RPC interface to create accounts, make moves in games, etc.
 
-The **Game State Processor** (GSP) is where moves are processed and new game states are created.
+The **Game State Processor** (GSP) is where dapp/game logics are processed and new game states are created.
 
-The front end or in our case: [SpaceXpanse Metaverse Simulator](https://github.com/orgs/SpaceXpanse/discussions) is where the dapp/game is displayed for users/players. It consumes game states. All the blockchain goodness is invisible to them.
+The front end or in our case: [**SpaceXpanse Metaverse Simulator**](https://github.com/SpaceXpanse/Metaverse/wiki) is where all is displayed for users/players. It consumes game states. 
 
 We'll look at the different parts in order, gradually building up to the point where you can confidently create your own games on the SpaceXpanse Multiverse platform.
 

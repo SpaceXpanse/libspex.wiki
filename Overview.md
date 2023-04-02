@@ -3,7 +3,7 @@
 The SpaceXpanse ROD blockchain is a decentralized data store. And there are 3 main components to an application or game.
 
 1. Daemon or headless part of ROD core wallet 
-2. Game state processor or GSP
+2. Game State Processor or GSP
 3. Front end
 
 
